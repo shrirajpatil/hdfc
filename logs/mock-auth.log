@@ -1,0 +1,1096 @@
+2025-09-02 15:25:04 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 27719 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-02 15:25:04 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 15:25:04 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-02 15:25:04 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:25:04 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-02 15:25:04 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-02 15:25:04 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-02 15:25:04 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 285 ms
+2025-09-02 15:25:04 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:25:04 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-02 15:25:04 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.595 seconds (process running for 0.7)
+2025-09-02 15:28:35 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-02 15:28:35 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-02 15:28:35 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-02 15:36:50 WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<?> com.example.hdfc.auth.controller.MockAuthController.login(java.util.Map<java.lang.String, java.lang.String>)]
+2025-09-02 15:37:04 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-02 15:37:04 INFO  c.e.h.a.c.MockAuthController - Token generated: 34459309-2833-47f2-bfe1-a2fdc01be268
+2025-09-02 15:38:14 WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingRequestHeaderException: Required request header 'Authorization' for method parameter type String is not present]
+2025-09-02 15:38:29 WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+2025-09-02 15:39:34 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-02 15:39:35 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-02 15:39:35 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 28369 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-02 15:39:35 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 15:39:35 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-02 15:39:35 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:39:35 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-02 15:39:35 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-02 15:39:35 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-02 15:39:35 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 254 ms
+2025-09-02 15:39:36 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:39:36 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-02 15:39:36 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.563 seconds (process running for 0.676)
+2025-09-02 15:40:22 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-02 15:40:22 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-02 15:40:22 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-02 15:40:22 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-02 15:40:22 INFO  c.e.h.a.c.MockAuthController - Token generated: 28c7360f-b28e-411a-9ebf-12526a5ced8f
+2025-09-02 15:40:24 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-02 15:40:24 INFO  c.e.h.a.c.MockAuthController - Token generated: 12878a26-4e2b-4838-98e1-856a7912f4e9
+2025-09-02 15:45:00 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-02 15:45:01 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-02 15:45:07 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 28489 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-02 15:45:07 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 15:45:08 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-02 15:45:08 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:45:08 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-02 15:45:08 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-02 15:45:08 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-02 15:45:08 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 251 ms
+2025-09-02 15:45:08 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:45:08 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-02 15:45:08 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.552 seconds (process running for 0.652)
+2025-09-02 15:45:16 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-02 15:45:16 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-02 15:45:16 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-02 15:45:16 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-02 15:45:16 INFO  c.e.h.a.c.MockAuthController - Token generated: f7dec54c-e2d4-4593-87c8-c25a3c603510
+2025-09-02 15:48:36 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-02 15:48:36 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-02 15:50:27 INFO  c.example.hdfc.HdfcApplicationTests - Starting HdfcApplicationTests using Java 24.0.2 with PID 28803 (started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-02 15:50:27 INFO  c.example.hdfc.HdfcApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 15:50:28 INFO  c.example.hdfc.HdfcApplicationTests - Started HdfcApplicationTests in 0.378 seconds (process running for 0.732)
+2025-09-02 15:50:35 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 28832 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-02 15:50:35 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 15:50:35 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-02 15:50:35 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:50:35 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-02 15:50:35 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-02 15:50:35 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-02 15:50:35 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 243 ms
+2025-09-02 15:50:35 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:50:35 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-02 15:50:35 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.534 seconds (process running for 0.642)
+2025-09-02 15:50:48 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-02 15:50:48 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-02 15:50:48 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-02 15:50:48 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-02 15:50:48 INFO  c.e.h.a.c.MockAuthController - Token generated: 96c5a8f7-eb09-45f8-925d-a62fc685a886
+2025-09-02 15:50:49 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-02 15:50:49 INFO  c.e.h.a.c.MockAuthController - Token generated: d1c946f6-4fd3-45a5-8212-ed1bb39937a9
+2025-09-02 15:50:49 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-02 15:50:49 INFO  c.e.h.a.c.MockAuthController - Token generated: 3085aa07-c040-41fa-abd8-0560643140cf
+2025-09-02 15:53:48 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-02 15:53:49 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-02 15:53:59 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 29112 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-02 15:53:59 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 15:53:59 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-02 15:53:59 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:53:59 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-02 15:53:59 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-02 15:53:59 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-02 15:53:59 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 255 ms
+2025-09-02 15:53:59 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:53:59 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-02 15:53:59 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.572 seconds (process running for 0.687)
+2025-09-02 15:54:07 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-02 15:54:07 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-02 15:54:07 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-02 15:54:07 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-02 15:54:07 INFO  c.e.h.a.c.MockAuthController - Token generated: 6383b8c8-eca9-45e2-90c0-a66b728074df
+2025-09-02 15:54:38 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-02 15:54:38 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-02 15:55:02 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 29150 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-02 15:55:02 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 15:55:02 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-02 15:55:02 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:55:02 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-02 15:55:02 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-02 15:55:02 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-02 15:55:02 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 266 ms
+2025-09-02 15:55:02 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-02 15:55:03 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-02 15:55:03 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.569 seconds (process running for 0.688)
+2025-09-02 17:55:33 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-02 17:55:33 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 10:23:37 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 2065 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 10:23:37 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 10:23:37 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 10:23:37 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:23:37 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 10:23:37 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 10:23:37 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 10:23:37 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 301 ms
+2025-09-03 10:23:37 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:23:37 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 10:23:37 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.618 seconds (process running for 0.763)
+2025-09-03 10:24:19 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 10:24:19 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 10:24:19 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 10:24:19 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:24:19 INFO  c.e.h.a.c.MockAuthController - Token generated: ba4fd137-568d-4df4-a9cd-1d5fa0b79ceb
+2025-09-03 10:24:20 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:24:20 INFO  c.e.h.a.c.MockAuthController - Token generated: 4c1b41ff-ea20-4391-aa77-6de55198886f
+2025-09-03 10:25:41 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 10:25:42 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 10:26:05 INFO  c.example.hdfc.HdfcApplicationTests - Starting HdfcApplicationTests using Java 24.0.2 with PID 2246 (started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 10:26:05 INFO  c.example.hdfc.HdfcApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 10:26:06 INFO  c.example.hdfc.HdfcApplicationTests - Started HdfcApplicationTests in 0.374 seconds (process running for 0.73)
+2025-09-03 10:26:33 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 2273 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 10:26:33 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 10:26:33 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 10:26:33 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:26:33 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 10:26:33 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 10:26:33 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 10:26:33 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 259 ms
+2025-09-03 10:26:33 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:26:34 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 10:26:34 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.554 seconds (process running for 0.661)
+2025-09-03 10:26:41 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 10:26:41 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 10:26:41 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-09-03 10:26:41 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:26:41 INFO  c.e.h.a.c.MockAuthController - Token generated: d8b9fee0-6cb6-4292-851b-9657ef328d6c
+2025-09-03 10:28:21 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 10:28:21 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 10:29:07 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 2425 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 10:29:07 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 10:29:08 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 10:29:08 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:29:08 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 10:29:08 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 10:29:08 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 10:29:08 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 251 ms
+2025-09-03 10:29:08 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:29:08 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 10:29:08 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.544 seconds (process running for 0.656)
+2025-09-03 10:29:14 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 10:29:14 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 10:29:14 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 10:29:14 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:29:14 INFO  c.e.h.a.c.MockAuthController - Token generated: b20550d2-60fe-4eea-ac37-8fa2000a2750
+2025-09-03 10:29:15 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:29:15 INFO  c.e.h.a.c.MockAuthController - Token generated: b90bb3a0-50f3-4d5d-9380-8eb25c87fa75
+2025-09-03 10:31:47 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 10:31:47 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 10:31:56 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 2456 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 10:31:56 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 10:31:56 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 10:31:56 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:31:56 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 10:31:56 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 10:31:56 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 10:31:56 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 252 ms
+2025-09-03 10:31:56 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:31:56 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 10:31:56 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.542 seconds (process running for 0.648)
+2025-09-03 10:32:00 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 10:32:00 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 10:32:00 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 10:32:00 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:32:00 INFO  c.e.h.a.c.MockAuthController - Token generated: 710e7674-ced0-4057-929f-48f6416b1ad2
+2025-09-03 10:32:08 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:32:08 INFO  c.e.h.a.c.MockAuthController - Token generated: 59287111-0a08-4d6e-a054-64c82db1dc3f
+2025-09-03 10:32:08 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:32:08 INFO  c.e.h.a.c.MockAuthController - Token generated: b009acb4-fadb-4513-a4fb-e406c61b6bfd
+2025-09-03 10:34:28 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 10:34:29 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 10:36:35 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 2922 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 10:36:35 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 10:36:36 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 10:36:36 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:36:36 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 10:36:36 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 10:36:36 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 10:36:36 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 275 ms
+2025-09-03 10:36:36 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:36:36 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 10:36:36 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.573 seconds (process running for 0.688)
+2025-09-03 10:37:01 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 10:37:01 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 10:37:01 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 10:37:01 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:37:01 INFO  c.e.h.a.c.MockAuthController - Token generated: 495ca81b-276f-4bf2-9900-01132adf9dd7
+2025-09-03 10:37:02 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:37:02 INFO  c.e.h.a.c.MockAuthController - Token generated: bbbd8d4e-a6d1-49f3-bdc6-ad40e6e75c5a
+2025-09-03 10:37:26 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 10:37:26 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 10:39:16 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 3008 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 10:39:16 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 10:39:16 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 10:39:16 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:39:16 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 10:39:16 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 10:39:16 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 10:39:16 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 275 ms
+2025-09-03 10:39:16 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:39:16 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 10:39:16 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.577 seconds (process running for 0.677)
+2025-09-03 10:39:34 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 10:39:34 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 10:39:34 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 10:39:34 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:39:34 INFO  c.e.h.a.c.MockAuthController - Token generated: 30aec8fc-5946-4647-9438-ef0d72fbd336
+2025-09-03 10:39:34 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:39:34 INFO  c.e.h.a.c.MockAuthController - Token generated: 8a8913e8-106b-47c3-88b7-78f3c784b863
+2025-09-03 10:39:35 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:39:35 INFO  c.e.h.a.c.MockAuthController - Token generated: 4311bc16-190e-4193-b6cc-88cbadc49d1f
+2025-09-03 10:39:35 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:39:35 INFO  c.e.h.a.c.MockAuthController - Token generated: 20543584-ee49-483c-b8f8-51b12a03dd65
+2025-09-03 10:39:35 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:39:35 INFO  c.e.h.a.c.MockAuthController - Token generated: bf950aca-1de4-4803-913a-f32242306e31
+2025-09-03 10:39:35 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:39:35 INFO  c.e.h.a.c.MockAuthController - Token generated: 5744da52-4340-420f-a0cd-7a947b61ac83
+2025-09-03 10:39:35 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:39:35 INFO  c.e.h.a.c.MockAuthController - Token generated: 242c18cc-a9a8-455c-b3fd-857bceb457df
+2025-09-03 10:40:33 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 10:40:33 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 10:40:58 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 3048 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 10:40:58 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 10:40:58 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 10:40:58 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:40:58 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 10:40:58 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 10:40:58 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 10:40:58 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 277 ms
+2025-09-03 10:40:58 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:40:58 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 10:40:58 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.581 seconds (process running for 0.685)
+2025-09-03 10:41:05 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 10:41:05 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 10:41:05 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 10:41:05 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:41:05 INFO  c.e.h.a.c.MockAuthController - Token generated: 5f472a55-2318-417c-896f-c7ba7c1360eb
+2025-09-03 10:41:05 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:41:05 INFO  c.e.h.a.c.MockAuthController - Token generated: 385c4445-5576-4a55-9afc-22a575a2dab7
+2025-09-03 10:41:05 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:41:05 INFO  c.e.h.a.c.MockAuthController - Token generated: 7c07a3ad-5dc8-47e6-96db-7633363fad8d
+2025-09-03 10:41:05 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:41:05 INFO  c.e.h.a.c.MockAuthController - Token generated: 63c0ea37-4ae0-49fe-83e5-66b9edf21f4e
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Token generated: fd0ed1c7-3e00-4a85-a89d-01c4ef3da5a2
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Token generated: 95869d81-a861-4905-86f0-260b9656dc09
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Token generated: ca2452c3-d1c4-405e-a2ab-632439f824d9
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Token generated: 7dc8bb2b-87be-4b69-b326-b05ce93138e0
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Token generated: cb600383-bdfe-4e3c-9155-39e21125dca5
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:41:06 INFO  c.e.h.a.c.MockAuthController - Token generated: 0cf09838-6308-4031-9ea0-851526442cc8
+2025-09-03 10:48:54 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 10:48:55 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 10:49:57 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 3213 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 10:49:57 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 10:49:57 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 10:49:57 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:49:57 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 10:49:57 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 10:49:57 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 10:49:57 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 275 ms
+2025-09-03 10:49:57 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:49:57 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 10:49:57 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.592 seconds (process running for 0.7)
+2025-09-03 10:50:24 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 10:50:24 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 10:50:24 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 10:50:24 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:24 INFO  c.e.h.a.c.MockAuthController - Token generated: 0110ca2e-ea4a-46f6-b54d-81a9291879f6
+2025-09-03 10:50:24 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:24 INFO  c.e.h.a.c.MockAuthController - Token generated: d71b4705-6c4d-43d2-b80d-4f5d298def4b
+2025-09-03 10:50:24 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:24 INFO  c.e.h.a.c.MockAuthController - Token generated: 3791af7c-80ab-4b95-be68-5b4e43004312
+2025-09-03 10:50:24 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:24 INFO  c.e.h.a.c.MockAuthController - Token generated: 57ec1fb1-227f-4528-9318-c488c9030673
+2025-09-03 10:50:24 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:24 INFO  c.e.h.a.c.MockAuthController - Token generated: 9cf6a860-3967-4d02-9d1f-4bcb04b807e4
+2025-09-03 10:50:25 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:25 INFO  c.e.h.a.c.MockAuthController - Token generated: 4fc1e17d-c2e9-4fb8-97a2-51fd46c4de4d
+2025-09-03 10:50:25 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:25 INFO  c.e.h.a.c.MockAuthController - Token generated: 37fc2545-07c7-4cc1-ba0a-3458a76ad1d2
+2025-09-03 10:50:25 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:25 INFO  c.e.h.a.c.MockAuthController - Token generated: 94cc2c1c-feee-4699-bb34-351fe6bacfe1
+2025-09-03 10:50:46 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:46 INFO  c.e.h.a.c.MockAuthController - Token generated: 8310a316-e43b-48c6-b8b5-87ba274cf4ba
+2025-09-03 10:50:46 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:46 INFO  c.e.h.a.c.MockAuthController - Token generated: 2b733091-32c2-4515-9ff2-3d9464d877ff
+2025-09-03 10:50:46 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:46 INFO  c.e.h.a.c.MockAuthController - Token generated: a916c426-c0aa-4d92-8b63-be51584f1979
+2025-09-03 10:50:47 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:47 INFO  c.e.h.a.c.MockAuthController - Token generated: a2515ecf-6b75-4240-98b5-f08b9314c101
+2025-09-03 10:50:47 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:47 INFO  c.e.h.a.c.MockAuthController - Token generated: 1eaf3e7e-cbb0-45f2-a0a0-1c351ee867fa
+2025-09-03 10:50:47 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:50:47 INFO  c.e.h.a.c.MockAuthController - Token generated: 53b48b4b-0b73-4622-8637-fe7f351b6cea
+2025-09-03 10:52:48 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:52:48 INFO  c.e.h.a.c.MockAuthController - Token generated: 0570a1d0-8195-4eb5-a2d8-4980ad74fbc1
+2025-09-03 10:52:49 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:52:49 INFO  c.e.h.a.c.MockAuthController - Token generated: 119884a0-8b67-41a9-9a66-9b7922a472f0
+2025-09-03 10:52:49 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:52:49 INFO  c.e.h.a.c.MockAuthController - Token generated: c719bdfb-8aff-46c2-a6d7-5fa6b6ce33d1
+2025-09-03 10:52:49 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:52:49 INFO  c.e.h.a.c.MockAuthController - Token generated: 29755341-14c9-47bc-8896-7735dd7e1ed5
+2025-09-03 10:52:49 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:52:49 INFO  c.e.h.a.c.MockAuthController - Token generated: 54fa794f-9e96-4155-84a9-8c1c69ec4331
+2025-09-03 10:53:41 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:53:41 INFO  c.e.h.a.c.MockAuthController - Token generated: 25b6086b-f3db-491e-ad0c-6153f7a94178
+2025-09-03 10:53:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:53:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 90495eb4-089a-4475-be46-dc6473954b5f
+2025-09-03 10:53:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:53:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 593aea22-98db-4182-8793-ed48b0e8a97b
+2025-09-03 10:53:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:53:42 INFO  c.e.h.a.c.MockAuthController - Token generated: ccc0132b-1e07-45c1-9bb6-9785e45ab03c
+2025-09-03 10:53:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:53:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 6c403ef5-bca5-4b0a-bcc9-a704305b557d
+2025-09-03 10:55:53 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 10:55:53 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 10:56:38 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 3489 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 10:56:38 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 10:56:38 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 10:56:38 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:56:38 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 10:56:38 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 10:56:38 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 10:56:38 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 275 ms
+2025-09-03 10:56:38 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 10:56:38 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 10:56:38 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.583 seconds (process running for 0.695)
+2025-09-03 10:57:16 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 10:57:16 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 10:57:16 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-09-03 10:57:16 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:16 INFO  c.e.h.a.c.MockAuthController - Token generated: 36bacb23-b8e8-4608-949e-077e32d294fa
+2025-09-03 10:57:16 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:16 INFO  c.e.h.a.c.MockAuthController - Token generated: 7bc07e47-8a63-4514-8e21-c2647190a7ed
+2025-09-03 10:57:16 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:16 INFO  c.e.h.a.c.MockAuthController - Token generated: abb73f88-2e54-47fc-83af-49f031a4a034
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Token generated: 0d2adb55-38ea-404b-a4f9-20a5e692eb31
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Token generated: 0b9f4660-8259-46d2-bc6c-801f65f3bce7
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Token generated: 0cd4deae-936d-4406-b7c0-8ebaef105ec8
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Token generated: 737c1639-d249-42b2-8d2a-d9b65b596df8
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Token generated: bafbc1ce-781c-4ee9-9b6a-879b07de2f62
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:17 INFO  c.e.h.a.c.MockAuthController - Token generated: 9cdb9de8-d415-4fe6-a856-aed5becb8e83
+2025-09-03 10:57:18 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:18 INFO  c.e.h.a.c.MockAuthController - Token generated: 74830319-a9f2-408f-8839-8597ffeac14b
+2025-09-03 10:57:59 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:59 INFO  c.e.h.a.c.MockAuthController - Token generated: 3911fb35-6ed8-4921-992a-5457174708c1
+2025-09-03 10:57:59 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:59 INFO  c.e.h.a.c.MockAuthController - Token generated: b6538ad8-e2db-450f-8440-65a681445565
+2025-09-03 10:57:59 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:57:59 INFO  c.e.h.a.c.MockAuthController - Token generated: 290b2c0a-042b-42fd-b85b-eddc5e11ecaa
+2025-09-03 10:58:00 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:00 INFO  c.e.h.a.c.MockAuthController - Token generated: 69f808b9-4ca4-4b31-8dcc-60c1c03524aa
+2025-09-03 10:58:00 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:00 INFO  c.e.h.a.c.MockAuthController - Token generated: 66c9f738-a3d8-4944-aca9-39b3e1401479
+2025-09-03 10:58:00 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:00 INFO  c.e.h.a.c.MockAuthController - Token generated: a4035cf9-6d18-4e5c-a6df-6348426c684a
+2025-09-03 10:58:21 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:21 INFO  c.e.h.a.c.MockAuthController - Token generated: 38769227-eaaa-4481-9904-cc520e2964d6
+2025-09-03 10:58:21 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:21 INFO  c.e.h.a.c.MockAuthController - Token generated: 20091708-1b30-4845-9b9a-44867acb4cc4
+2025-09-03 10:58:21 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:21 INFO  c.e.h.a.c.MockAuthController - Token generated: 8cc570f7-b16f-440e-9f92-79eecf3f6005
+2025-09-03 10:58:21 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:21 INFO  c.e.h.a.c.MockAuthController - Token generated: 6ec8ea36-753b-4731-9aed-494fc741e3b3
+2025-09-03 10:58:22 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:22 INFO  c.e.h.a.c.MockAuthController - Token generated: b6a81abe-1e2c-4b25-aa3a-3f8d31a33395
+2025-09-03 10:58:22 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:22 INFO  c.e.h.a.c.MockAuthController - Token generated: 257cc4f3-1920-4cde-8be7-f4b6684182d8
+2025-09-03 10:58:22 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:22 INFO  c.e.h.a.c.MockAuthController - Token generated: 629eecbb-657a-44eb-ba0a-b11d6628e226
+2025-09-03 10:58:22 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:22 INFO  c.e.h.a.c.MockAuthController - Token generated: 1b6aeb0c-842a-4d41-802d-798c7973ffa5
+2025-09-03 10:58:22 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:58:22 INFO  c.e.h.a.c.MockAuthController - Token generated: ed3e96dd-f771-4763-9261-f29e11ba1d67
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Token generated: 65109fe3-5891-4f1a-a660-e648bad1bfca
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Token generated: b4a5a7ee-b52a-48cd-80e7-2505d7bcaacf
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Token generated: d7adc957-1426-42a1-a00b-925d82b499a2
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Token generated: 14783293-951a-4180-a8d8-4c379cbb7940
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Token generated: 519304b8-a3a8-4f01-8f95-9434fd93892d
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:59:10 INFO  c.e.h.a.c.MockAuthController - Token generated: 1976ced4-b118-4839-b9d3-ecee7881a4bf
+2025-09-03 10:59:11 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:59:11 INFO  c.e.h.a.c.MockAuthController - Token generated: 833cbea9-5e66-4f63-83ac-dd804abc25dc
+2025-09-03 10:59:11 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 10:59:11 INFO  c.e.h.a.c.MockAuthController - Token generated: 145b82b6-d5e2-4725-874c-c31d4b4dd153
+2025-09-03 11:00:06 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:00:06 INFO  c.e.h.a.c.MockAuthController - Token generated: 28fd6107-2190-455b-9446-2a9eb1bde88a
+2025-09-03 11:00:06 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:00:06 INFO  c.e.h.a.c.MockAuthController - Token generated: bce8a69f-cabf-4dd2-8fe2-541bbe52b7cc
+2025-09-03 11:00:06 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:00:06 INFO  c.e.h.a.c.MockAuthController - Token generated: 8b56b4a6-9dd0-4b96-bad4-2c87c6b514e1
+2025-09-03 11:00:06 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:00:06 INFO  c.e.h.a.c.MockAuthController - Token generated: 24ce107d-c00c-4754-8923-d7d7f76c0ec9
+2025-09-03 11:00:13 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:00:13 INFO  c.e.h.a.c.MockAuthController - Token generated: 7d373219-0719-42a5-8997-7073d14f88db
+2025-09-03 11:00:13 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:00:13 INFO  c.e.h.a.c.MockAuthController - Token generated: c69a59dd-a6e8-486b-a9f4-aa71814845ec
+2025-09-03 11:00:13 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:00:13 INFO  c.e.h.a.c.MockAuthController - Token generated: 52ace618-c53f-417b-aa1a-9e54b6f3d25d
+2025-09-03 11:02:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:02:42 INFO  c.e.h.a.c.MockAuthController - Token generated: ece99710-0582-4874-80c9-5f13896cbca0
+2025-09-03 11:02:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:02:42 INFO  c.e.h.a.c.MockAuthController - Token generated: d9f45cee-a7ec-4e8a-96a5-2525c3725c76
+2025-09-03 11:02:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:02:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 00337467-9a2f-49d7-878b-31c3919b8657
+2025-09-03 11:11:01 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: testuser
+2025-09-03 11:11:01 INFO  c.e.h.a.c.MockAuthController - Token generated: 5885d70b-f806-4563-8d01-9355c5d2ec19
+2025-09-03 11:11:11 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: 
+2025-09-03 11:11:11 INFO  c.e.h.a.c.MockAuthController - Token generated: 3f2c4b1d-2a00-4f86-b55a-6a774f3de462
+2025-09-03 11:11:16 WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character ('}' (code 125)): expected a value]
+2025-09-03 11:16:24 WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character ('}' (code 125)): expected a value]
+2025-09-03 11:16:31 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:16:31 INFO  c.e.h.a.c.MockAuthController - Token generated: dd95fcfe-f487-4b0b-a8c4-de5cdce0b7a9
+2025-09-03 11:16:32 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:16:32 INFO  c.e.h.a.c.MockAuthController - Token generated: bad56aee-4c5a-4f19-a733-3575ab88ea79
+2025-09-03 11:16:32 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:16:32 INFO  c.e.h.a.c.MockAuthController - Token generated: 92e5ed1b-09d3-4948-bb87-2395cccdd671
+2025-09-03 11:16:40 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:16:40 INFO  c.e.h.a.c.MockAuthController - Token generated: 6a5928c8-5494-426c-87bb-ae1b999b9ba9
+2025-09-03 11:16:40 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:16:40 INFO  c.e.h.a.c.MockAuthController - Token generated: 93ad0e32-af1f-48ce-ae44-79525cb21ce4
+2025-09-03 11:16:40 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:16:40 INFO  c.e.h.a.c.MockAuthController - Token generated: 035d066b-b927-415e-807b-64e462775a9a
+2025-09-03 11:17:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:17:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 159fe372-fb4f-42af-8e55-86f42b5e23d6
+2025-09-03 11:17:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:17:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 4678804a-af65-46a6-80fc-59c518705946
+2025-09-03 11:18:32 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:18:32 INFO  c.e.h.a.c.MockAuthController - Token generated: 8cb4b6cb-ff97-423f-a7ed-440102cd3322
+2025-09-03 11:32:43 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 4396 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:32:43 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:32:43 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:32:43 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:32:43 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:32:43 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:32:43 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:32:43 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 261 ms
+2025-09-03 11:32:43 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:32:43 WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-09-03 11:32:44 INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-03 11:32:44 ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-09-03 11:33:24 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 4551 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:33:24 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:33:24 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:33:24 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:33:24 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:33:24 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:33:24 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:33:24 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 262 ms
+2025-09-03 11:33:24 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:33:24 WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-09-03 11:33:24 INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-03 11:33:24 ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-09-03 11:33:53 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 11:33:53 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 11:34:01 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 4576 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:34:01 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:34:01 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:34:01 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:34:01 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:34:01 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:34:01 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:34:01 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 256 ms
+2025-09-03 11:34:01 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:34:01 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 11:34:01 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.557 seconds (process running for 0.665)
+2025-09-03 11:34:08 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 11:34:08 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 11:34:08 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 11:34:08 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:34:08 INFO  c.e.h.a.c.MockAuthController - Token generated: 407e7711-ac0c-4c67-81fb-f55e5b654193
+2025-09-03 11:34:08 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:34:08 INFO  c.e.h.a.c.MockAuthController - Token generated: 4de434e2-e437-455e-a284-9b9facf74ace
+2025-09-03 11:34:22 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:34:22 INFO  c.e.h.a.c.MockAuthController - Token generated: f7f60838-d159-43bb-b462-54e143cb33e5
+2025-09-03 11:34:22 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:34:22 INFO  c.e.h.a.c.MockAuthController - Token generated: f42328d1-a3e8-4dea-b7a3-e777d63eeaa9
+2025-09-03 11:34:57 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:34:57 INFO  c.e.h.a.c.MockAuthController - Token generated: a12a147f-664f-45ea-afde-f67bc2eeb557
+2025-09-03 11:34:57 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:34:57 INFO  c.e.h.a.c.MockAuthController - Token generated: e40e85ad-0f0b-4f98-bd24-b558d4314179
+2025-09-03 11:34:57 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:34:57 INFO  c.e.h.a.c.MockAuthController - Token generated: 3bff33f5-37ae-44f2-b328-6d0f7905b75c
+2025-09-03 11:34:57 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:34:57 INFO  c.e.h.a.c.MockAuthController - Token generated: 3ae39008-fe81-4899-98f6-fb9aba7efea0
+2025-09-03 11:34:57 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:34:57 INFO  c.e.h.a.c.MockAuthController - Token generated: 64838f1a-8861-425c-986f-c917907e05f6
+2025-09-03 11:35:37 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 11:35:37 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 11:36:25 INFO  c.example.hdfc.HdfcApplicationTests - Starting HdfcApplicationTests using Java 24.0.2 with PID 4715 (started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:36:25 INFO  c.example.hdfc.HdfcApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:36:26 INFO  c.example.hdfc.HdfcApplicationTests - Started HdfcApplicationTests in 0.463 seconds (process running for 0.852)
+2025-09-03 11:36:31 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 4762 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:36:31 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:36:31 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:36:31 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:36:31 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:36:31 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:36:31 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:36:31 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 285 ms
+2025-09-03 11:36:31 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:36:31 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 11:36:31 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.609 seconds (process running for 0.718)
+2025-09-03 11:36:47 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 11:36:47 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 11:36:47 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 11:36:47 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:36:47 INFO  c.e.h.a.c.MockAuthController - Token generated: d7c651b0-102d-4209-a39d-695559ebfc9c
+2025-09-03 11:36:47 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:36:47 INFO  c.e.h.a.c.MockAuthController - Token generated: 1a67a1af-4b12-4693-aa3a-e82ae6b084dd
+2025-09-03 11:38:35 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 11:38:35 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 11:38:37 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 4799 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:38:37 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:38:37 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:38:37 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:38:37 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:38:37 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:38:37 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:38:37 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 270 ms
+2025-09-03 11:38:37 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:38:37 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 11:38:37 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.57 seconds (process running for 0.678)
+2025-09-03 11:38:45 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 11:38:45 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 11:38:45 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-09-03 11:38:45 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:38:45 INFO  c.e.h.a.c.MockAuthController - Token generated: 71ae61af-6349-4e83-a612-6b295c9b7aca
+2025-09-03 11:38:46 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:38:46 INFO  c.e.h.a.c.MockAuthController - Token generated: bd0ae93f-252d-4649-be84-a420763c8d50
+2025-09-03 11:38:46 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:38:46 INFO  c.e.h.a.c.MockAuthController - Token generated: a6b346aa-e0e3-483b-b596-b70f2a1120c6
+2025-09-03 11:39:23 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 11:39:23 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 11:39:30 INFO  c.example.hdfc.HdfcApplicationTests - Starting HdfcApplicationTests using Java 24.0.2 with PID 4843 (started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:39:30 INFO  c.example.hdfc.HdfcApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:39:30 INFO  c.example.hdfc.HdfcApplicationTests - Started HdfcApplicationTests in 0.421 seconds (process running for 0.777)
+2025-09-03 11:39:38 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 4867 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:39:38 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:39:39 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:39:39 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:39:39 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:39:39 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:39:39 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:39:39 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 280 ms
+2025-09-03 11:39:39 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:39:39 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 11:39:39 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.581 seconds (process running for 0.693)
+2025-09-03 11:39:48 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 11:39:48 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 11:39:48 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-09-03 11:39:48 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:39:48 INFO  c.e.h.a.c.MockAuthController - Token generated: baaab34a-9293-46a6-9f29-2417c1cc9f12
+2025-09-03 11:39:48 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:39:48 INFO  c.e.h.a.c.MockAuthController - Token generated: a1d5279c-5d23-49a1-9735-6c5683df9f53
+2025-09-03 11:39:48 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:39:48 INFO  c.e.h.a.c.MockAuthController - Token generated: ad5b5581-49fb-4266-b523-465e0b1f7a53
+2025-09-03 11:39:49 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:39:49 INFO  c.e.h.a.c.MockAuthController - Token generated: 4798c765-55b7-45b7-9360-3fd1c92e077e
+2025-09-03 11:40:10 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 11:40:10 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 11:40:20 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 4885 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:40:20 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:40:21 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:40:21 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:40:21 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:40:21 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:40:21 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:40:21 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 269 ms
+2025-09-03 11:40:21 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:40:21 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 11:40:21 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.579 seconds (process running for 0.685)
+2025-09-03 11:40:27 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 11:40:27 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 11:40:27 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-09-03 11:40:27 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:40:27 INFO  c.e.h.a.c.MockAuthController - Token generated: c1fbc728-c826-4418-9fba-50e9cf2ea70e
+2025-09-03 11:40:27 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:40:27 INFO  c.e.h.a.c.MockAuthController - Token generated: 3a840929-b822-4f63-ba51-3d56f267536c
+2025-09-03 11:40:28 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:40:28 INFO  c.e.h.a.c.MockAuthController - Token generated: 08462041-0090-4bea-9db1-91254772b51e
+2025-09-03 11:40:28 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:40:28 INFO  c.e.h.a.c.MockAuthController - Token generated: d81aa525-2170-4600-a5ed-b84210425766
+2025-09-03 11:40:28 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:40:28 INFO  c.e.h.a.c.MockAuthController - Token generated: 73c20bb3-7e57-44e2-9727-e376cd5da39a
+2025-09-03 11:40:28 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:40:28 INFO  c.e.h.a.c.MockAuthController - Token generated: 42f2a417-a693-48a7-8917-9afd5b0c1caa
+2025-09-03 11:41:45 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 11:41:45 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 11:41:51 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 5023 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:41:51 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:41:51 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:41:51 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:41:51 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:41:51 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:41:51 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:41:51 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 269 ms
+2025-09-03 11:41:51 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:41:51 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 11:41:51 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.569 seconds (process running for 0.689)
+2025-09-03 11:41:57 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 11:41:57 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 11:41:57 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 11:41:57 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:41:57 INFO  c.e.h.a.c.MockAuthController - Token generated: 5673054e-8dc5-438d-8031-2d3de6de5166
+2025-09-03 11:41:57 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:41:57 INFO  c.e.h.a.c.MockAuthController - Token generated: a93340af-2a8f-4859-bcfd-aeb68d8d38b3
+2025-09-03 11:41:58 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:41:58 INFO  c.e.h.a.c.MockAuthController - Token generated: 1bc61697-2d8b-42b4-8667-f867531290df
+2025-09-03 11:41:58 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:41:58 INFO  c.e.h.a.c.MockAuthController - Token generated: 16c0466e-dce4-4ac8-b268-1367ab75f6fe
+2025-09-03 11:42:34 ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: No login attempts found in last 5 minutes.] with root cause
+java.lang.RuntimeException: No login attempts found in last 5 minutes.
+	at com.example.hdfc.LogChartService.generateLoginAttemptsChart(LogChartService.java:54)
+	at com.example.hdfc.LogChartController.generateChart(LogChartController.java:19)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2025-09-03 11:43:44 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 11:43:44 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 11:43:49 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 5047 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:43:49 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:43:49 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:43:49 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:43:49 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:43:49 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:43:49 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:43:49 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 269 ms
+2025-09-03 11:43:49 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:43:49 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 11:43:49 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.572 seconds (process running for 0.682)
+2025-09-03 11:43:55 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 11:43:55 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 11:43:55 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 11:43:55 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:43:55 INFO  c.e.h.a.c.MockAuthController - Token generated: b1d057c2-383b-42cd-8e7f-093efc200113
+2025-09-03 11:43:55 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:43:55 INFO  c.e.h.a.c.MockAuthController - Token generated: 76dd8ae2-c4c5-410b-8f9d-9b0cc4d3d0f3
+2025-09-03 11:43:56 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:43:56 INFO  c.e.h.a.c.MockAuthController - Token generated: 4f4c8bdf-d69a-4117-926b-c8b343b2c5bb
+2025-09-03 11:44:00 ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: No login attempts found in last 5 minutes.] with root cause
+java.lang.RuntimeException: No login attempts found in last 5 minutes.
+	at com.example.hdfc.LogChartService.generateLoginAttemptsChart(LogChartService.java:58)
+	at com.example.hdfc.LogChartController.generateChart(LogChartController.java:19)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2025-09-03 11:44:01 ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: No login attempts found in last 5 minutes.] with root cause
+java.lang.RuntimeException: No login attempts found in last 5 minutes.
+	at com.example.hdfc.LogChartService.generateLoginAttemptsChart(LogChartService.java:58)
+	at com.example.hdfc.LogChartController.generateChart(LogChartController.java:19)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2025-09-03 11:44:55 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 11:44:55 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 11:45:00 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 5085 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:45:00 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:45:00 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:45:00 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:45:00 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:45:00 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:45:01 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:45:01 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 270 ms
+2025-09-03 11:45:01 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:45:01 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 11:45:01 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.573 seconds (process running for 0.675)
+2025-09-03 11:45:10 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 11:45:10 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 11:45:10 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 11:45:10 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:45:10 INFO  c.e.h.a.c.MockAuthController - Token generated: a5e8931b-3239-4426-84bb-62d927f0b788
+2025-09-03 11:45:10 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:45:10 INFO  c.e.h.a.c.MockAuthController - Token generated: 14938e74-0c14-46f8-9b83-5cc1155fe6f1
+2025-09-03 11:45:11 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:45:11 INFO  c.e.h.a.c.MockAuthController - Token generated: ea87f4a0-e955-4396-85c5-797117007cf8
+2025-09-03 11:45:18 ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: No login attempts found in last 5 minutes.] with root cause
+java.lang.RuntimeException: No login attempts found in last 5 minutes.
+	at com.example.hdfc.LogChartService.generateLoginAttemptsChart(LogChartService.java:58)
+	at com.example.hdfc.LogChartController.generateChart(LogChartController.java:19)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2025-09-03 11:45:19 ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: No login attempts found in last 5 minutes.] with root cause
+java.lang.RuntimeException: No login attempts found in last 5 minutes.
+	at com.example.hdfc.LogChartService.generateLoginAttemptsChart(LogChartService.java:58)
+	at com.example.hdfc.LogChartController.generateChart(LogChartController.java:19)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2025-09-03 11:47:05 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 11:47:05 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 11:47:12 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 5123 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 11:47:12 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 11:47:12 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 11:47:12 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:47:12 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 11:47:12 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 11:47:12 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 11:47:12 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 275 ms
+2025-09-03 11:47:12 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 11:47:12 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 11:47:12 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.58 seconds (process running for 0.689)
+2025-09-03 11:47:17 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 11:47:17 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 11:47:17 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 11:47:17 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:17 INFO  c.e.h.a.c.MockAuthController - Token generated: 2ed25680-c95a-4a94-881f-cf5d7192688a
+2025-09-03 11:47:17 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:17 INFO  c.e.h.a.c.MockAuthController - Token generated: ec243085-7bdb-4f2b-90b9-99d8f321a1cb
+2025-09-03 11:47:18 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:18 INFO  c.e.h.a.c.MockAuthController - Token generated: a25773c9-b5a7-466c-b4ac-6db0b2828a07
+2025-09-03 11:47:41 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:41 INFO  c.e.h.a.c.MockAuthController - Token generated: 805aa9a4-4614-4985-8fd6-440ed5d1734f
+2025-09-03 11:47:41 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:41 INFO  c.e.h.a.c.MockAuthController - Token generated: dc6223e4-6644-4c59-bf19-cc668fbacea8
+2025-09-03 11:47:41 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:41 INFO  c.e.h.a.c.MockAuthController - Token generated: eec0fa06-4048-4be3-8d97-6fbd5b79c190
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 403a6f84-3d69-4230-87e1-8759bf2f5292
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 11bfdc02-064c-4d37-b156-cf117e3344b0
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 00b51bc2-a7d9-464c-b682-3da86d32a352
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 24fd4b66-744d-4046-8361-fea22cf254a3
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 2aba1c42-f528-40cd-be75-a59082f0cf7c
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:42 INFO  c.e.h.a.c.MockAuthController - Token generated: 1182ccac-4f4c-4fa3-aae4-e8de7655a3fa
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Token generated: 431e0c95-c310-486b-b4a2-57cbe91468ec
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Token generated: ca3ed518-0d71-43df-a86c-c0f183fe65e9
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Token generated: e811ea09-73c3-4d2a-94b4-6eeff386b9ba
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Token generated: ea4ba208-9f4b-4d12-93c4-fda3c27a5ded
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Token generated: 168aa57c-5645-4b02-ba81-58f7063ec090
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:43 INFO  c.e.h.a.c.MockAuthController - Token generated: 818b9e1e-2a19-434f-a8f1-e0f8d1f50ca9
+2025-09-03 11:47:44 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:44 INFO  c.e.h.a.c.MockAuthController - Token generated: 864d88af-e487-48db-abc5-92d2049e46a1
+2025-09-03 11:47:44 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:47:44 INFO  c.e.h.a.c.MockAuthController - Token generated: f566392f-64f5-4d1b-a39d-f9817a767207
+2025-09-03 11:49:45 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 11:49:45 INFO  c.e.h.a.c.MockAuthController - Token generated: f51cfa2d-0bb1-45bc-a11e-08e0e3bf3c51
+2025-09-03 12:04:33 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 12:04:33 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 12:15:32 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 5655 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 12:15:32 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 12:15:32 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 12:15:32 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 12:15:32 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 12:15:32 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 12:15:32 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 12:15:32 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 287 ms
+2025-09-03 12:15:32 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 12:15:32 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 12:15:32 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.603 seconds (process running for 0.717)
+2025-09-03 12:15:55 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 12:15:55 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 12:15:55 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-09-03 12:15:55 WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2025-09-03 12:16:16 INFO  c.e.h.a.c.MockAuthController - Token validated: e811ea09-73c3-4d2a-94b4-6eeff386b9ba
+2025-09-03 14:55:33 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 14:55:33 INFO  c.e.h.a.c.MockAuthController - Token generated: cbb576c2-016e-40c5-b5f5-4ffbee676085
+2025-09-03 14:55:56 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 14:55:56 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-03 14:56:09 INFO  com.example.hdfc.HdfcApplication - Starting HdfcApplication using Java 24.0.2 with PID 7885 (/Users/SHRIRAJP/Downloads/hdfc/build/classes/java/main started by SHRIRAJP in /Users/SHRIRAJP/Downloads/hdfc)
+2025-09-03 14:56:09 INFO  com.example.hdfc.HdfcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-03 14:56:09 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-03 14:56:09 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-03 14:56:09 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-03 14:56:09 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03 14:56:09 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-03 14:56:09 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 253 ms
+2025-09-03 14:56:09 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-03 14:56:09 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-03 14:56:09 INFO  com.example.hdfc.HdfcApplication - Started HdfcApplication in 0.541 seconds (process running for 0.65)
+2025-09-03 14:56:13 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03 14:56:13 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-03 14:56:13 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-03 14:56:13 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 14:56:13 INFO  c.e.h.a.c.MockAuthController - Token generated: f1de311c-3544-4a5c-a3ce-56d21a269811
+2025-09-03 14:56:13 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 14:56:13 INFO  c.e.h.a.c.MockAuthController - Token generated: 9c677f9b-7a35-4647-aac8-1b7f13ba5eb7
+2025-09-03 14:56:14 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 14:56:14 INFO  c.e.h.a.c.MockAuthController - Token generated: 05a233bc-3334-4054-a187-15fbdcb6cd4d
+2025-09-03 14:56:14 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 14:56:14 INFO  c.e.h.a.c.MockAuthController - Token generated: abb37266-794c-417e-b19f-f3f52daef7f4
+2025-09-03 14:56:14 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 14:56:14 INFO  c.e.h.a.c.MockAuthController - Token generated: 752c8682-f68c-48fe-81da-d3aa0cfd0633
+2025-09-03 14:56:14 INFO  c.e.h.a.c.MockAuthController - Login attempt for user: test
+2025-09-03 14:56:14 INFO  c.e.h.a.c.MockAuthController - Token generated: a540f9c8-0a24-4a6c-864f-b55729466dde
+2025-09-03 16:03:59 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03 16:03:59 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
